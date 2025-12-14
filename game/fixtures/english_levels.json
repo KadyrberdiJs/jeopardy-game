@@ -1,0 +1,170 @@
+[
+  {
+    "model": "game.level",
+    "pk": 5,
+    "fields": {
+      "name": "Upper-Intermediate Football",
+      "order": 5
+    }
+  },
+  {
+    "model": "game.level",
+    "pk": 6,
+    "fields": {
+      "name": "Advanced Football",
+      "order": 6
+    }
+  },
+
+  {
+    "model": "game.category",
+    "pk": 21,
+    "fields": {
+      "name": "World Cup Surprises",
+      "description": "Shocking moments in World Cup history",
+      "level": 5
+    }
+  },
+  {
+    "model": "game.category",
+    "pk": 22,
+    "fields": {
+      "name": "Legendary Goals",
+      "description": "Iconic goals that made history",
+      "level": 5
+    }
+  },
+  {
+    "model": "game.category",
+    "pk": 23,
+    "fields": {
+      "name": "Club Rivalries",
+      "description": "Famous derbies and rival clubs",
+      "level": 5
+    }
+  },
+  {
+    "model": "game.category",
+    "pk": 24,
+    "fields": {
+      "name": "Football Records",
+      "description": "Impressive statistical achievements",
+      "level": 5
+    }
+  },
+  {
+    "model": "game.category",
+    "pk": 25,
+    "fields": {
+      "name": "Manager Legends",
+      "description": "Greatest coaches in history",
+      "level": 5
+    }
+  },
+
+  {"model": "game.question", "fields": {"category": 21, "points": 100, "question_text": "Country that beat Brazil 2-1 in 1950 final upset", "answer": "uruguay", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 21, "points": 200, "question_text": "North Korea beat this giant 1-0 in 1966", "answer": "italy", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 21, "points": 300, "question_text": "Germany destroyed Brazil 7-1 in this year", "answer": "2014", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 21, "points": 400, "question_text": "Costa Rica reached quarter-finals in this year", "answer": "2014", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 21, "points": 500, "question_text": "Saudi Arabia beat eventual champions here in 2022", "answer": "argentina", "is_used": false}},
+
+  {"model": "game.question", "fields": {"category": 22, "points": 100, "question_text": "Maradona's infamous 'Hand of God' goal year", "answer": "1986", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 22, "points": 200, "question_text": "Van Basten's stunning volley in Euro final year", "answer": "1988", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 22, "points": 300, "question_text": "Bergkamp's magical touch vs Newcastle club", "answer": "arsenal", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 22, "points": 400, "question_text": "Zidane's volley in 2002 Champions League final", "answer": "madrid", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 22, "points": 500, "question_text": "Roberto Carlos' impossible bending free kick country", "answer": "brazil", "is_used": false}},
+
+  {"model": "game.question", "fields": {"category": 23, "points": 100, "question_text": "Biggest Madrid derby: Real vs ...", "answer": "atletico", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 23, "points": 200, "question_text": "Manchester derby: United vs ...", "answer": "city", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 23, "points": 300, "question_text": "Milan derby: Inter vs ...", "answer": "milan", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 23, "points": 400, "question_text": "Glasgow derby: Celtic vs ...", "answer": "rangers", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 23, "points": 500, "question_text": "Superclásico: Boca vs ...", "answer": "river", "is_used": false}},
+
+  {"model": "game.question", "fields": {"category": 24, "points": 100, "question_text": "Most expensive transfer ever (player name)", "answer": "neymar", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 24, "points": 200, "question_text": "Oldest player to score in World Cup (name)", "answer": "roger", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 24, "points": 300, "question_text": "Fastest hat-trick in Premier League (minutes)", "answer": "sadio", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 24, "points": 400, "question_text": "Most consecutive Premier League titles club", "answer": "manchester", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 24, "points": 500, "question_text": "Player with most Champions League titles", "answer": "modric", "is_used": false}},
+
+  {"model": "game.question", "fields": {"category": 25, "points": 100, "question_text": "Treble-winning Man Utd manager", "answer": "ferguson", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 25, "points": 200, "question_text": "Barcelona dream team creator", "answer": "cruyff", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 25, "points": 300, "question_text": "Inventor of tiki-taka style", "answer": "guardiola", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 25, "points": 400, "question_text": "Three Champions Leagues with three clubs", "answer": "ancelotti", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 25, "points": 500, "question_text": "Longest-serving Premier League manager", "answer": "wenger", "is_used": false}},
+
+  {
+    "model": "game.category",
+    "pk": 26,
+    "fields": {
+      "name": "Tragic Events",
+      "description": "Sad moments in football history",
+      "level": 6
+    }
+  },
+  {
+    "model": "game.category",
+    "pk": 27,
+    "fields": {
+      "name": "Miracle Comebacks",
+      "description": "Impossible recoveries",
+      "level": 6
+    }
+  },
+  {
+    "model": "game.category",
+    "pk": 28,
+    "fields": {
+      "name": "Forgotten Heroes",
+      "description": "Underrated legends",
+      "level": 6
+    }
+  },
+  {
+    "model": "game.category",
+    "pk": 29,
+    "fields": {
+      "name": "Stadium Disasters",
+      "description": "Tragic stadium incidents",
+      "level": 6
+    }
+  },
+  {
+    "model": "game.category",
+    "pk": 30,
+    "fields": {
+      "name": "Football Scandals",
+      "description": "Controversial moments",
+      "level": 6
+    }
+  },
+
+  {"model": "game.question", "fields": {"category": 26, "points": 100, "question_text": "Plane crash killed Torino team year", "answer": "superga", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 26, "points": 200, "question_text": "Munich air disaster affected this club", "answer": "manchester", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 26, "points": 300, "question_text": "Chapecoense plane crash year", "answer": "2016", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 26, "points": 400, "question_text": "Zambia national team tragedy year", "answer": "1993", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 26, "points": 500, "question_text": "Heysel Stadium disaster final teams", "answer": "liverpool", "is_used": false}},
+
+  {"model": "game.question", "fields": {"category": 27, "points": 100, "question_text": "Liverpool's 2005 final comeback city", "answer": "istanbul", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 27, "points": 200, "question_text": "Barcelona 6-1 PSG comeback year", "answer": "2017", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 27, "points": 300, "question_text": "1999 UCL final winners", "answer": "manchester united", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 27, "points": 400, "question_text": "Deportivo beat Milan 4-0 after losing first leg", "answer": "2004", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 27, "points": 500, "question_text": "Tracey Crouch MP comeback against this team", "answer": "tottenham", "is_used": false}},
+
+  {"model": "game.question", "fields": {"category": 28, "points": 100, "question_text": "Hungarian player, Golden Team captain", "answer": "puskas", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 28, "points": 200, "question_text": "Socrates led this Brazilian movement", "answer": "democracy", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 28, "points": 300, "question_text": "Lev Yashin, only goalkeeper to win this", "answer": "ballon", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 28, "points": 400, "question_text": "George Best played for this national team", "answer": "northern", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 28, "points": 500, "question_text": "Eusebio, Mozambique-born legend club", "answer": "benfica", "is_used": false}},
+
+  {"model": "game.question", "fields": {"category": 29, "points": 100, "question_text": "Hillsborough disaster year", "answer": "1989", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 29, "points": 200, "question_text": "Heysel Stadium tragedy year", "answer": "1985", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 29, "points": 300, "question_text": "Ibrox disaster year (1971)", "answer": "1971", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 29, "points": 400, "question_text": "Estadio Nacional disaster country", "answer": "peru", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 29, "points": 500, "question_text": "Port Said stadium riot country", "answer": "egypt", "is_used": false}},
+
+  {"model": "game.question", "fields": {"category": 30, "points": 100, "question_text": "Calciopoli scandal affected this league", "answer": "italy", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 30, "points": 200, "question_text": "Maradona failed drug test year", "answer": "1994", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 30, "points": 300, "question_text": "Luis Suarez bite incident year", "answer": "2014", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 30, "points": 400, "question_text": "FIFA corruption scandal year", "answer": "2015", "is_used": false}},
+  {"model": "game.question", "fields": {"category": 30, "points": 500, "question_text": "Super League announcement backlash year", "answer": "2021", "is_used": false}}
+]
